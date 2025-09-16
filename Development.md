@@ -9,4 +9,4 @@ After downloading file, unzip contents and go to `Help > Install New Software...
 
 Then you can easily install plugin:
 
-<img alt="image" src="https://github.com/user-attachments/assets/a9135ed0-e1e9-47f2-819c-b76900a91194" />
+<img width="1182" height="282" alt="image" src="https://github.com/user-attachments/assets/6e04c6b0-e8de-4bec-8039-780edca179b5" />
